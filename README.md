@@ -26,6 +26,16 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 
 ### 1. Install Dependencies
 On Arch Linux, install PyQt6 via `pacman`:
+
 ```bash
 sudo pacman -S python-pyqt6
+```
+### 2. Running 
+On Arch linux :
+
+```bash
+python3 weather_widget.py
+```
+
+
 
