@@ -28,7 +28,7 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 ## Installation & Running
 
 ### 1. Install PyQt6
-- **Arch Linux / Archcraft**:
+- **Arch Linux / Arch**:
   ```bash
   sudo pacman -S python-pyqt6
   ```
@@ -52,7 +52,7 @@ python3 weather_widget.py
 
 Since window managers handle floating and stacking differently, here is how to ensure the widget behaves correctly on popular Linux WMs/DEs:
 
-### 🔹 Bspwm (Archcraft) *Which I use*
+### 🔹 Bspwm (Arch) *Which I use*
 Add this rule to your `~/.config/bspwm/bspwmrc`:
 ```bash
 bspc rule -a "WeatherWidget" state=floating sticky=on border=off
