@@ -8,26 +8,24 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 
 ---
 
-## ✨ Features
+## Features
 
 - **Hover & Slide Animation**: Smoothly slides into view when hovered and tucks away when you mouse out.
-- **Auto Geolocation**: Automatically detects your city and coordinates via IP address (`ip-api.com`).
-- **Free Weather API**: Powered by **Open-Meteo** (requires **no API key**).
-- **Glassmorphism UI**: Modern translucent dark theme styled with custom QSS.
+- **Auto Geolocation**: Automatically detects your city and coordinates via IP address.
 - **Always on Top**: Floats cleanly above your workspace windows.
 - **Permanent Close Button**: Built-in `✕` button in the top right to quit the widget instantly.
 - **Auto-Refresh**: Updates weather data automatically every 15 minutes.
 
 ---
 
-## 📦 Requirements
+## Requirements
 
 - Python 3.9+
 - PyQt6
 
 ---
 
-## 🚀 Installation & Running
+## Installation & Running
 
 ### 1. Install PyQt6
 - **Arch Linux / Archcraft**:
@@ -50,11 +48,11 @@ python3 weather_widget.py
 
 ---
 
-## ⚙️ Window Manager Compatibility (Bspwm, i3, Hyprland, etc.)
+## Window Manager Compatibility (Bspwm, i3, Hyprland, etc.)
 
 Since window managers handle floating and stacking differently, here is how to ensure the widget behaves correctly on popular Linux WMs/DEs:
 
-### 🔹 Bspwm (Archcraft)
+### 🔹 Bspwm (Archcraft) *Which I use*
 Add this rule to your `~/.config/bspwm/bspwmrc`:
 ```bash
 bspc rule -a "WeatherWidget" state=floating sticky=on border=off
@@ -79,7 +77,7 @@ Most stacking desktop environments respect the `Always on Top` and `Tool` window
 
 ---
 
-## 🛠️ Customization
+## Customization
 
 You can easily adjust widget settings inside `weather_widget.py`:
 - `self.expanded_width` / `self.expanded_height`: Card dimensions.
