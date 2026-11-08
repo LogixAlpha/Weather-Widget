@@ -1,5 +1,3 @@
-# Weather-Widget
-
 # Floating Sliding Weather Widget for Linux (Arch)
 
 A lightweight, frameless floating desktop weather widget built with **Python** and **PyQt6**. It anchors to the bottom-right corner of your screen, remaining tucked away until you hover over it to reveal current weather conditions.
