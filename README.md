@@ -26,7 +26,7 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 
 ### 1. Install PyQt6
 
-On Arch Linux / Archcraft:
+On Arch Linux :
 ```bash
 sudo pacman -S python-pyqt6
 ```
