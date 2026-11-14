@@ -1,91 +1,74 @@
-# 🌤️ Slide-Out Weather Widget for Linux
+# Slide-Out Desktop Weather Widget
 
-A lightweight, frameless floating desktop weather widget built with **Python** and **PyQt6**. It anchors to the bottom-right corner of your screen, remaining tucked away until you hover over it to reveal current weather conditions.
-
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
-![PyQt6](https://img.shields.io/badge/PyQt6-GUI-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-
----
+A lightweight, frameless desktop weather widget for Linux built with Python and PyQt6. It stays hidden against the bottom-right corner of your screen until you hover over it to reveal current weather conditions.
 
 ## Features
 
-- **Hover & Slide Animation**: Smoothly slides into view when hovered and tucks away when you mouse out.
-- **Auto Geolocation**: Automatically detects your city and coordinates via IP address.
-- **Always on Top**: Floats cleanly above your workspace windows.
-- **Permanent Close Button**: Built-in `✕` button in the top right to quit the widget instantly.
-- **Auto-Refresh**: Updates weather data automatically every 15 minutes.
-
----
+- **Multi-Theme Engine**: Includes 5 built-in color schemes (Catppuccin Mocha, Nord Frost, Dracula Night, Gruvbox Warm, and Light Glass).
+- **Persistent Settings**: Saves your theme preference automatically to `~/.config/weather_widget/config.json`.
+- **Hover Slide Animation**: Smoothly expands into view on mouse hover and collapses when the cursor leaves.
+- **Auto Geolocation**: Resolves location coordinates automatically via IP address (`ip-api.com`).
+- **Open-Meteo Integration**: Fetches real-time weather and wind data with no API key required.
+- **Window Manager Friendly**: Includes explicit window titles and class properties for easy rule matching on Bspwm, i3, Hyprland, and Openbox.
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.9 or newer
 - PyQt6
 
----
-
-## Installation & Running
+## Installation
 
 ### 1. Install PyQt6
-- **Arch Linux / Arch**:
-  ```bash
-  sudo pacman -S python-pyqt6
-  ```
-- **Ubuntu / Debian / Linux Mint**:
-  ```bash
-  sudo apt install python3-pyqt6
-  ```
-- **Fedora**:
-  ```bash
-  sudo dnf install python3-pyqt6
-  ```
+
+On Arch Linux / Archcraft:
+```bash
+sudo pacman -S python-pyqt6
+```
+
+On Ubuntu / Debian:
+```bash
+sudo apt install python3-pyqt6
+```
+
+On Fedora:
+```bash
+sudo dnf install python3-pyqt6
+```
 
 ### 2. Run the Widget
+
 ```bash
 python3 weather_widget.py
 ```
 
----
+## Changing Themes
 
-## Window Manager Compatibility (Bspwm, i3, Hyprland, etc.)
+Click the palette icon in the header bar to open the theme menu and switch color profiles. Your selected theme will persist across restarts.
 
-Since window managers handle floating and stacking differently, here is how to ensure the widget behaves correctly on popular Linux WMs/DEs:
+## Window Manager Configuration
 
-### 🔹 Bspwm (Arch) *Which I use*
-Add this rule to your `~/.config/bspwm/bspwmrc`:
+To ensure the widget stays floating, borderless, and pinned across all workspaces:
+
+### Bspwm
+Add the following rule to `~/.config/bspwm/bspwmrc`:
 ```bash
 bspc rule -a "WeatherWidget" state=floating sticky=on border=off
 ```
-Then restart Bspwm (`Ctrl + Super + R`).
+Then reload Bspwm (`bspc wm -r`).
 
-### 🔹 i3 / Sway
-Add this line to your `~/.config/i3/config` or `~/.config/sway/config`:
+### i3 / Sway
+Add this line to your i3 or Sway configuration file:
 ```text
 for_window [title="WeatherWidget"] floating enable, sticky enable, border none
 ```
 
-### 🔹 Hyprland
-Add this window rule to your `~/.config/hypr/hyprland.conf`:
+### Hyprland
+Add these rules to `~/.config/hypr/hyprland.conf`:
 ```text
 windowrulev2 = float, class:^(WeatherWidget)$
 windowrulev2 = pin, class:^(WeatherWidget)$
 ```
 
-### 🔹 GNOME / KDE / XFCE
-Most stacking desktop environments respect the `Always on Top` and `Tool` window flags automatically. If needed, you can use system extension settings or window rules to pin it across workspaces.
+## License
 
----
-
-## Customization
-
-You can easily adjust widget settings inside `weather_widget.py`:
-- `self.expanded_width` / `self.expanded_height`: Card dimensions.
-- `self.peek_width`: Width of the visible handle when collapsed.
-- `self.anim.setDuration(...)`: Slide animation speed in milliseconds.
-
----
-
-## 📄 License
-
-MIT License. Feel free to use, modify, and share!
+MIT
