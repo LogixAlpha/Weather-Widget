@@ -1,6 +1,12 @@
 # Slide-Out Desktop Weather Widget
 
-A lightweight, frameless desktop weather widget for Linux built with Python and PyQt6. It stays hidden against the bottom-right corner of your screen until you hover over it to reveal current weather conditions.
+A lightweight, frameless floating desktop weather widget built with **Python** and **PyQt6**. It anchors to the bottom-right corner of your screen, remaining tucked away until you hover over it to reveal current weather conditions.
+
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
+![PyQt6](https://img.shields.io/badge/PyQt6-GUI-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+---
 
 ## Features
 
