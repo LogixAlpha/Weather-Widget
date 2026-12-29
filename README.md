@@ -61,7 +61,7 @@ Click the palette icon in the header bar to open the theme menu and switch color
 
 To ensure the widget stays floating, borderless, and pinned across all workspaces:
 
-### KDE Plasma (KWin)
+### KDE Plasma (KWin) <img src="https://cdn.simpleicons.org/kdeplasma" alt="KDE Plasma" width="50" height="50"/>
 PyQt's native flags handle floating and always-on-top behavior automatically under KWin. To pin the widget across all virtual desktops:
 1. Focus the widget window and press `Alt + F3`.
 2. Navigate to **More Actions** > **On All Desktops**.
