@@ -27,17 +27,22 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 
 ### 1. Install PyQt6
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+
 On Arch Linux :
 ```bash
 sudo pacman -S python-pyqt6
 ```
 
-On Ubuntu / Debian:![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+
+On Ubuntu / Debian:
 ```bash
 sudo apt install python3-pyqt6
 ```
 
-On Fedora:  ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+
+On Fedora:  
 ```bash
 sudo dnf install python3-pyqt6
 ```
