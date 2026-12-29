@@ -18,6 +18,7 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 - **Window Manager Friendly**: Includes explicit window titles and class properties for easy rule matching on Bspwm, i3, Hyprland, and Openbox.
 <img width="1920" height="1043" alt="Screenshot_2026-12-29-23-05-41_1920x1080" src="https://github.com/user-attachments/assets/1e5339f7-090c-4278-b55c-726e7ff38176" />
                                                               ***Tested on ArchCraft bspwm***
+  
 ## Requirements
 
 - Python 3.9 or newer
