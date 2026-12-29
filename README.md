@@ -19,29 +19,25 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 <img width="1920" height="1043" alt="Tested on ArchCraft bspwm" src="https://github.com/user-attachments/assets/1e5339f7-090c-4278-b55c-726e7ff38176" />   ***Tested on ArchCraft bspwm (Location is Not Accurate!)***
   
 ## Requirements
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 - Python 3.9 or newer
 - PyQt6
 
 ## Installation
 
 ### 1. Install PyQt6
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 On Arch Linux :
 ```bash
 sudo pacman -S python-pyqt6
 ```
 
-On Ubuntu / Debian:
+On Ubuntu / Debian:![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)  ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 ```bash
 sudo apt install python3-pyqt6
 ```
 
-On Fedora:
+On Fedora:  ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
 ```bash
 sudo dnf install python3-pyqt6
 ```
