@@ -16,7 +16,7 @@ A lightweight, frameless floating desktop weather widget built with **Python** a
 - **Auto Geolocation**: Resolves location coordinates automatically via IP address (`ip-api.com`).
 - **Open-Meteo Integration**: Fetches real-time weather and wind data with no API key required.
 - **Window Manager Friendly**: Includes explicit window titles and class properties for easy rule matching on Bspwm, i3, Hyprland, and Openbox.
-<img width="1920" height="1043" alt="Tested on ArchCraft bspwm" src="https://github.com/user-attachments/assets/1e5339f7-090c-4278-b55c-726e7ff38176" />    
+<img width="1920" height="1043" alt="Tested on ArchCraft bspwm" src="https://github.com/user-attachments/assets/1e5339f7-090c-4278-b55c-726e7ff38176" />   ***Tested on ArchCraft bspwm (Location is Not Accurate!)***
   
 ## Requirements
 
