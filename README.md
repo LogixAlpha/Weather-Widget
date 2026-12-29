@@ -57,13 +57,12 @@ python3 weather_widget.py
 
 Click the palette icon in the header bar to open the theme menu and switch color profiles. Your selected theme will persist across restarts.
 
-## Window Manager Configuration  <p>
+## Window Manager Configuration 
   <img src="https://cdn.simpleicons.org/kdeplasma" alt="KDE Plasma" width="50" height="50"/>
   <img src="https://cdn.simpleicons.org/bspwm/808080" alt="bspwm" width="50" height="50"/>
   <img src="https://cdn.simpleicons.org/i3" alt="i3" width="50" height="50"/>
   <img src="https://cdn.simpleicons.org/sway" alt="Sway" width="50" height="50"/>
   <img src="https://cdn.simpleicons.org/hyprland" alt="Hyprland" width="50" height="50"/>
-</p>
 
 To ensure the widget stays floating, borderless, and pinned across all workspaces:
 
