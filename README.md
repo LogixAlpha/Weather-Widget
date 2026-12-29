@@ -57,11 +57,7 @@ python3 weather_widget.py
 
 Click the palette icon in the header bar to open the theme menu and switch color profiles. Your selected theme will persist across restarts.
 
-## Window Manager Configuration
-
-To ensure the widget stays floating, borderless, and pinned across all workspaces:
-
-<p>
+## Window Manager Configuration  <p>
   <img src="https://cdn.simpleicons.org/kdeplasma" alt="KDE Plasma" width="50" height="50"/>
   <img src="https://cdn.simpleicons.org/bspwm/808080" alt="bspwm" width="50" height="50"/>
   <img src="https://cdn.simpleicons.org/i3" alt="i3" width="50" height="50"/>
@@ -69,26 +65,34 @@ To ensure the widget stays floating, borderless, and pinned across all workspace
   <img src="https://cdn.simpleicons.org/hyprland" alt="Hyprland" width="50" height="50"/>
 </p>
 
-### KDE Plasma (KWin) 
+To ensure the widget stays floating, borderless, and pinned across all workspaces:
+
+
+
+### KDE Plasma (KWin) ![KDE Plasma](https://img.shields.io/badge/KDE_Plasma-1D99F3?style=for-the-badge&logo=kdeplasma&logoColor=white)
 PyQt's native flags handle floating and always-on-top behavior automatically under KWin. To pin the widget across all virtual desktops:
 1. Focus the widget window and press `Alt + F3`.
 2. Navigate to **More Actions** > **On All Desktops**.
 *(Alternatively, create a rule in `System Settings > Window Management > Window Rules` matching Window Class `WeatherWidget`).*
 
-### Bspwm
+### Bspwm ![bspwm](https://img.shields.io/badge/bspwm-2E2E2E?style=for-the-badge&logo=bspwm&logoColor=white)
+
 Add the following rule to `~/.config/bspwm/bspwmrc`:
 ```bash
 bspc rule -a "WeatherWidget" state=floating sticky=on border=off
 ```
 Then reload Bspwm (`bspc wm -r`).
 
-### i3 / Sway
+### i3 / Sway ![i3](https://img.shields.io/badge/i3-52C0FF?style=for-the-badge&logo=i3&logoColor=white) ![Sway](https://img.shields.io/badge/Sway-68751C?style=for-the-badge&logo=sway&logoColor=white)
+
+
 Add this line to your i3 or Sway configuration file:
 ```text
 for_window [title="WeatherWidget"] floating enable, sticky enable, border none
 ```
 
-### Hyprland
+### Hyprland ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black)
+
 Add these rules to `~/.config/hypr/hyprland.conf`:
 ```text
 windowrulev2 = float, class:^(WeatherWidget)$
